@@ -1,0 +1,12 @@
+[package]
+name = "maxsim"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "ColBERT-style late-interaction MaxSim scoring for multi-vector retrieval"
+repository = "https://github.com/maxbaluev/maxsim-rs"
+keywords = ["retrieval", "colbert", "late-interaction", "maxsim", "embeddings"]
+categories = ["science", "algorithms", "text-processing"]
+readme = "README.md"
+
+[dependencies]
